@@ -1,0 +1,49 @@
+country,cc,years_asked,postings,pct
+United States,us,0 to 1 year,4062,8.9
+United States,us,2 to 4 years,10489,22.9
+United States,us,5 to 7 years,12447,27.1
+United States,us,8 to 10 years,6735,14.7
+United States,us,11 years or more,1936,4.2
+United States,us,Not stated,10194,22.2
+India,in,0 to 1 year,1970,6.0
+India,in,2 to 4 years,8330,25.3
+India,in,5 to 7 years,7624,23.1
+India,in,8 to 10 years,5169,15.7
+India,in,11 years or more,2155,6.5
+India,in,Not stated,7710,23.4
+United Kingdom,gb,0 to 1 year,284,3.6
+United Kingdom,gb,2 to 4 years,1195,15.1
+United Kingdom,gb,5 to 7 years,1426,18.0
+United Kingdom,gb,8 to 10 years,576,7.3
+United Kingdom,gb,11 years or more,117,1.5
+United Kingdom,gb,Not stated,4339,54.7
+Canada,ca,0 to 1 year,282,5.3
+Canada,ca,2 to 4 years,1188,22.4
+Canada,ca,5 to 7 years,1443,27.2
+Canada,ca,8 to 10 years,726,13.7
+Canada,ca,11 years or more,152,2.9
+Canada,ca,Not stated,1521,28.6
+Germany,de,0 to 1 year,133,3.8
+Germany,de,2 to 4 years,610,17.5
+Germany,de,5 to 7 years,760,21.8
+Germany,de,8 to 10 years,255,7.3
+Germany,de,11 years or more,36,1.0
+Germany,de,Not stated,1698,48.6
+Singapore,sg,0 to 1 year,69,4.3
+Singapore,sg,2 to 4 years,288,17.9
+Singapore,sg,5 to 7 years,492,30.6
+Singapore,sg,8 to 10 years,268,16.7
+Singapore,sg,11 years or more,47,2.9
+Singapore,sg,Not stated,443,27.6
+Australia,au,0 to 1 year,44,3.8
+Australia,au,2 to 4 years,210,17.9
+Australia,au,5 to 7 years,259,22.1
+Australia,au,8 to 10 years,165,14.1
+Australia,au,11 years or more,25,2.1
+Australia,au,Not stated,469,40.0
+United Arab Emirates,ae,0 to 1 year,14,2.5
+United Arab Emirates,ae,2 to 4 years,131,23.4
+United Arab Emirates,ae,5 to 7 years,163,29.2
+United Arab Emirates,ae,8 to 10 years,83,14.8
+United Arab Emirates,ae,11 years or more,12,2.1
+United Arab Emirates,ae,Not stated,156,27.9

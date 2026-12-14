@@ -1,0 +1,150 @@
+country,cc,role,postings,pay_pct
+United States,us,"Systems, C++ and performance",105,87.6
+United States,us,Engineering management,552,82.8
+United States,us,Mobile,145,82.1
+United States,us,Frontend,126,81.7
+United States,us,DevOps and SRE,814,80.7
+United States,us,Backend,691,80.5
+United States,us,Product,1431,80.2
+United States,us,Design,829,79.5
+United States,us,ML and AI,2035,78.9
+United States,us,FP&A and financial analysis,214,78.5
+United States,us,Security,1071,78.3
+United States,us,Solutions and sales engineering,944,78.3
+United States,us,Legal and compliance,787,77.6
+United States,us,QA and testing,122,77.0
+United States,us,Full-stack,494,76.5
+United States,us,Tax,143,76.2
+United States,us,System and IT admin,1159,74.4
+United States,us,Embedded and hardware,1412,74.3
+United States,us,Business development and partnerships,674,73.3
+United States,us,Sales operations and enablement,343,73.2
+United States,us,Marketing,1896,72.2
+United States,us,Data engineering,376,72.1
+United States,us,Solutions architecture,508,72.0
+United States,us,Consulting and strategy,897,71.7
+United States,us,Sales,2788,71.5
+United States,us,Accounting and payroll,572,70.3
+United States,us,People and HR,840,69.6
+United States,us,"Civil, mechanical and core engineering",1491,69.5
+United States,us,Analytics,425,69.4
+United States,us,Finance,346,68.8
+United States,us,Project and program management,944,67.9
+United States,us,Technical support,333,67.3
+United States,us,Healthcare and life sciences,1733,67.1
+United States,us,Customer success,1106,66.7
+United States,us,Operations,1219,66.1
+United States,us,Account management,913,65.7
+United States,us,Languages and translation,148,65.5
+United States,us,Trust and safety,121,65.3
+United States,us,"Sales development (SDR, BDR)",469,64.8
+United States,us,Video and creative media,292,63.0
+United States,us,"Enterprise apps (SAP, Salesforce, ERP)",342,62.6
+United States,us,Content and writing,295,62.0
+United States,us,Admin and assistants,632,56.6
+United States,us,Field and territory sales,233,53.6
+United States,us,Supply chain and logistics,1238,51.8
+United States,us,Education and training,280,51.1
+United States,us,Investment and fund services,315,50.8
+United States,us,Retail and store sales,188,34.6
+United States,us,Banking and insurance,788,28.0
+United States,us,AI training and data annotation,292,23.6
+United States,us,Software engineering,1884,84.3
+India,in,Business development and partnerships,236,5.1
+India,in,Tax,154,3.2
+India,in,Sales,816,2.9
+India,in,Frontend,140,2.9
+India,in,"Sales development (SDR, BDR)",120,2.5
+India,in,People and HR,439,2.1
+India,in,Marketing,530,1.9
+India,in,Customer success,687,1.7
+India,in,Backend,923,1.6
+India,in,Healthcare and life sciences,693,1.4
+India,in,Data engineering,637,1.4
+India,in,Account management,497,1.4
+India,in,Project and program management,797,1.3
+India,in,Operations,691,1.3
+India,in,Design,667,1.3
+India,in,Accounting and payroll,774,1.2
+India,in,"Civil, mechanical and core engineering",645,1.1
+India,in,Legal and compliance,312,1.0
+India,in,Sales operations and enablement,102,1.0
+India,in,ML and AI,1473,0.9
+India,in,Consulting and strategy,649,0.9
+India,in,Product,542,0.9
+India,in,Banking and insurance,439,0.9
+India,in,Embedded and hardware,1078,0.8
+India,in,Solutions and sales engineering,355,0.8
+India,in,Engineering management,255,0.8
+India,in,DevOps and SRE,763,0.7
+India,in,Supply chain and logistics,546,0.7
+India,in,Education and training,149,0.7
+India,in,Mobile,134,0.7
+India,in,Full-stack,773,0.6
+India,in,Security,674,0.6
+India,in,Admin and assistants,489,0.6
+India,in,Technical support,465,0.6
+India,in,Audit and controls,159,0.6
+India,in,Analytics,736,0.5
+India,in,Solutions architecture,379,0.5
+India,in,FP&A and financial analysis,202,0.5
+India,in,Investment and fund services,229,0.4
+India,in,Field and territory sales,320,0.3
+India,in,"Enterprise apps (SAP, Salesforce, ERP)",1314,0.2
+India,in,QA and testing,544,0.2
+India,in,Finance,437,0.2
+India,in,System and IT admin,422,0.2
+India,in,Content and writing,161,0.0
+India,in,"Systems, C++ and performance",160,0.0
+India,in,Trust and safety,118,0.0
+India,in,Software engineering,1910,0.9
+United Kingdom,gb,Backend,204,32.4
+United Kingdom,gb,Engineering management,109,30.3
+United Kingdom,gb,Healthcare and life sciences,117,27.4
+United Kingdom,gb,System and IT admin,157,24.2
+United Kingdom,gb,Solutions and sales engineering,196,23.5
+United Kingdom,gb,ML and AI,433,22.2
+United Kingdom,gb,Design,167,22.2
+United Kingdom,gb,DevOps and SRE,210,21.9
+United Kingdom,gb,Operations,152,21.1
+United Kingdom,gb,Business development and partnerships,167,20.4
+United Kingdom,gb,Marketing,411,19.5
+United Kingdom,gb,Product,199,19.1
+United Kingdom,gb,Customer success,220,18.6
+United Kingdom,gb,Security,197,17.3
+United Kingdom,gb,"Sales development (SDR, BDR)",199,17.1
+United Kingdom,gb,People and HR,147,17.0
+United Kingdom,gb,Consulting and strategy,224,16.5
+United Kingdom,gb,Sales,539,16.0
+United Kingdom,gb,Embedded and hardware,121,15.7
+United Kingdom,gb,Project and program management,136,15.4
+United Kingdom,gb,Solutions architecture,105,13.3
+United Kingdom,gb,Account management,214,12.6
+United Kingdom,gb,Legal and compliance,248,12.1
+United Kingdom,gb,Admin and assistants,103,10.7
+United Kingdom,gb,Supply chain and logistics,135,5.2
+United Kingdom,gb,Software engineering,301,25.6
+Canada,ca,Backend,182,73.6
+Canada,ca,Product,239,67.8
+Canada,ca,Customer success,139,66.9
+Canada,ca,Full-stack,142,65.5
+Canada,ca,Marketing,244,65.2
+Canada,ca,Design,148,64.2
+Canada,ca,Security,137,62.8
+Canada,ca,DevOps and SRE,139,62.6
+Canada,ca,ML and AI,354,59.0
+Canada,ca,Account management,121,57.9
+Canada,ca,Consulting and strategy,128,56.2
+Canada,ca,Sales,237,54.9
+Canada,ca,Banking and insurance,104,50.0
+Canada,ca,Software engineering,311,74.6
+Germany,de,ML and AI,169,23.7
+Germany,de,Sales,346,20.8
+Germany,de,Solutions and sales engineering,117,20.5
+Germany,de,Consulting and strategy,119,17.6
+Germany,de,Marketing,192,17.2
+Germany,de,AI training and data annotation,276,13.4
+Germany,de,Software engineering,103,47.6
+Singapore,sg,Sales,169,3.6
+Singapore,sg,ML and AI,107,1.9
+Australia,au,Sales,147,8.2

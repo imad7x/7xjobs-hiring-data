@@ -1,0 +1,146 @@
+country,cc,company,postings,pay_pct
+United States,us,SpaceX,3043,45.6
+United States,us,Anduril Industries,2327,97.5
+United States,us,Peraton,999,98.3
+United States,us,OpenAI,676,100.0
+United States,us,Sargent & Lundy,592,96.1
+United States,us,Truist,561,20.3
+United States,us,Anthropic,554,99.3
+United States,us,Quanta Services,448,23.2
+United States,us,Databricks,381,92.9
+United States,us,TSMG,370,3.0
+United States,us,TEKsystems,361,78.4
+United States,us,Hearst,354,34.2
+United States,us,Stripe,350,1.4
+United States,us,Veeva Systems,345,94.5
+United States,us,Axon,327,60.6
+United States,us,Luminis Health,322,96.6
+United States,us,CoreWeave,312,97.4
+United States,us,Hub International,309,43.4
+United States,us,Cloudflare,295,66.8
+United States,us,Weekday,271,59.8
+United States,us,Genentech,248,87.1
+United States,us,Crusoe,244,93.0
+United States,us,W. R. Berkley,238,53.4
+United States,us,Pure Storage,234,98.7
+United States,us,ASM,234,0.0
+India,in,Accenture,967,0.0
+India,in,Marriott International,837,0.0
+India,in,Genpact,834,0.0
+India,in,Hitachi,739,0.0
+India,in,Citibank,728,0.0
+India,in,Amgen,631,0.0
+India,in,Photon Interactive,604,0.0
+India,in,Bosch Group,583,0.0
+India,in,Weekday,567,30.5
+India,in,JLL,528,0.2
+India,in,Qualcomm,508,0.2
+India,in,Kotak Mahindra Bank,482,0.0
+India,in,WSP India,452,0.0
+India,in,PwC,441,0.0
+India,in,Aster Prime Hospital,409,0.0
+India,in,Xoriant,376,0.0
+India,in,Cisco,374,0.3
+India,in,Eurofins Discovery India,360,0.3
+India,in,Hilton,336,0.0
+India,in,Hewlett Packard Enterprise,327,0.3
+India,in,Micron,312,0.0
+India,in,GE Vernova,295,0.0
+India,in,Vodafone,292,0.0
+India,in,Deutsche Bank,252,0.0
+India,in,MUFG Bank Boston Corporate & Tech Hub,247,0.0
+United Kingdom,gb,Leonardo UK,349,22.1
+United Kingdom,gb,V.Group India,286,1.0
+United Kingdom,gb,Wavemaker,142,0.0
+United Kingdom,gb,Deliveroo,117,0.9
+United Kingdom,gb,Nebius,111,6.3
+United Kingdom,gb,Cloudflare,107,63.6
+United Kingdom,gb,Mistral AI,103,0.0
+United Kingdom,gb,Davies North America,96,2.1
+United Kingdom,gb,Welo Global,85,4.7
+United Kingdom,gb,Methods (an Alten company),78,0.0
+United Kingdom,gb,Anduril Industries,76,0.0
+United Kingdom,gb,Faculty,75,0.0
+United Kingdom,gb,Huzzle,75,1.3
+United Kingdom,gb,Airwallex,74,4.1
+United Kingdom,gb,Capco,74,0.0
+United Kingdom,gb,Biffa,71,0.0
+United Kingdom,gb,Checkout.com,65,1.5
+United Kingdom,gb,Graphcore,63,1.6
+United Kingdom,gb,Reiss,63,0.0
+United Kingdom,gb,Veeva Systems,63,0.0
+United Kingdom,gb,Elastic,58,58.6
+United Kingdom,gb,WPP,55,0.0
+United Kingdom,gb,Monzo (referrals),54,85.2
+United Kingdom,gb,Baringa,53,0.0
+United Kingdom,gb,Anthropic,52,94.2
+Canada,ca,Royal Bank of Canada,414,15.0
+Canada,ca,Hub International,138,75.4
+Canada,ca,Affirm,118,96.6
+Canada,ca,SYSTRA,109,18.3
+Canada,ca,OpenText,94,77.7
+Canada,ca,Black & McDonald,93,31.2
+Canada,ca,MaintainX,86,97.7
+Canada,ca,Lightspeed,77,11.7
+Canada,ca,Questrade,75,82.7
+Canada,ca,Tailscale,74,100.0
+Canada,ca,Stripe,72,0.0
+Canada,ca,Cohere,72,95.8
+Canada,ca,HelloFresh,71,94.4
+Canada,ca,Bison Transport,66,0.0
+Canada,ca,Dropbox,66,98.5
+Canada,ca,Lyft,64,14.1
+Canada,ca,Tenstorrent,59,3.4
+Canada,ca,Okta,58,98.3
+Canada,ca,Figma,57,100.0
+Canada,ca,Instacart,54,100.0
+Canada,ca,PointClickCare,49,91.8
+Canada,ca,Mozilla,47,93.6
+Canada,ca,Mercury,47,100.0
+Canada,ca,Capco,44,90.9
+Canada,ca,Elastic,44,100.0
+Germany,de,TSMG,340,10.3
+Germany,de,Isar Aerospace,122,0.0
+Germany,de,Frog Design,110,0.0
+Germany,de,Welo Global,96,9.4
+Germany,de,Forvis Mazars,82,0.0
+Germany,de,HelloFresh,79,5.1
+Germany,de,Nebius,76,2.6
+Germany,de,Clera,74,60.8
+Germany,de,Mozilla,62,83.9
+Germany,de,Celonis,60,0.0
+Germany,de,væridion,56,0.0
+Germany,de,Veeva Systems,56,87.5
+Germany,de,Wavemaker,53,0.0
+Germany,de,Grafana Labs,49,87.8
+Germany,de,Mistral AI,49,0.0
+Germany,de,Proxima Fusion GmbH,47,0.0
+Germany,de,Andercore,36,19.4
+Germany,de,Databricks,36,0.0
+Germany,de,Planet Labs,36,97.2
+Germany,de,ClickHouse,35,57.1
+Germany,de,Capco,34,0.0
+Germany,de,Black Semiconductor,31,0.0
+Germany,de,Focused,30,0.0
+Germany,de,Huzzle,30,0.0
+Germany,de,SumUp,30,0.0
+Singapore,sg,OKX,193,0.0
+Singapore,sg,Airwallex,127,3.9
+Singapore,sg,Binance,120,0.0
+Singapore,sg,ASM,63,0.0
+Singapore,sg,Stripe,52,0.0
+Singapore,sg,OpenAI,46,4.3
+Singapore,sg,Cloudflare,43,0.0
+Singapore,sg,Databricks,31,0.0
+Singapore,sg,Rolling Arrays,30,0.0
+Singapore,sg,Firmus,28,0.0
+Australia,au,Anduril Industries,62,6.5
+Australia,au,Firmus,41,0.0
+Australia,au,Airwallex,40,5.0
+Australia,au,Databricks,29,0.0
+Australia,au,Halter,28,0.0
+Australia,au,Binance,27,3.7
+Australia,au,IMC Group,27,0.0
+United Arab Emirates,ae,Bybit,67,0.0
+United Arab Emirates,ae,Binance,53,0.0
+United Arab Emirates,ae,Air Arabia,26,0.0
